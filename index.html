@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Sizing Properties</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background:#f2f2f2;
+            margin:20px;
+        }
+
+        h1{
+            text-align:center;
+        }
+
+        .box{
+            border:3px solid black;
+            padding:20px;
+            margin:20px auto;
+            text-align:center;
+            font-weight:bold;
+        }
+
+        /* Width & Height */
+        .widthHeight{
+            width:300px;
+            height:100px;
+            background:lightblue;
+        }
+
+        /* Width in Percentage */
+        .percentage{
+            width:70%;
+            height:80px;
+            background:lightgreen;
+        }
+
+        /* Viewport Width & Height */
+        .viewport{
+            width:50vw;
+            height:20vh;
+            background:orange;
+        }
+
+        /* Min Width & Max Width */
+        .minMaxWidth{
+            width:60%;
+            min-width:250px;
+            max-width:600px;
+            background:pink;
+        }
+
+        /* Min Height */
+        .minHeight{
+            min-height:150px;
+            background:lightcoral;
+        }
+
+        /* Max Height */
+        .maxHeight{
+            max-height:100px;
+            overflow:auto;
+            background:khaki;
+        }
+
+        /* Content Box */
+        .contentBox{
+            width:200px;
+            padding:30px;
+            border:10px solid red;
+            box-sizing:content-box;
+            background:lightgray;
+        }
+
+        /* Border Box */
+        .borderBox{
+            width:200px;
+            padding:30px;
+            border:10px solid blue;
+            box-sizing:border-box;
+            background:plum;
+        }
+
+        /* EM Unit */
+        .emBox{
+            font-size:20px;
+            width:15em;
+            background:lightsalmon;
+        }
+
+        /* REM Unit */
+        html{
+            font-size:16px;
+        }
+
+        .remBox{
+            width:20rem;
+            background:lightseagreen;
+        }
+
+        /* Auto Width */
+        .autoBox{
+            width:auto;
+            background:gold;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<h1>CSS Sizing Properties Example</h1>
+
+<div class="box widthHeight">
+    Width: 300px<br>
+    Height: 100px
+</div>
+
+<div class="box percentage">
+    Width: 70%
+</div>
+
+<div class="box viewport">
+    Width: 50vw<br>
+    Height: 20vh
+</div>
+
+<div class="box minMaxWidth">
+    min-width: 250px<br>
+    max-width: 600px
+</div>
+
+<div class="box minHeight">
+    min-height: 150px
+</div>
+
+<div class="box maxHeight">
+    max-height: 100px<br><br>
+    This box has more content.<br>
+    Scroll to see the remaining text.<br>
+    Line 1<br>
+    Line 2<br>
+    Line 3<br>
+    Line 4<br>
+    Line 5<br>
+    Line 6<br>
+</div>
+
+<div class="box contentBox">
+    box-sizing: content-box
+</div>
+
+<div class="box borderBox">
+    box-sizing: border-box
+</div>
+
+<div class="box emBox">
+    Width: 15em
+</div>
+
+<div class="box remBox">
+    Width: 20rem
+</div>
+
+<div class="box autoBox">
+    Width: auto
+</div>
+
+</body>
+</html>
